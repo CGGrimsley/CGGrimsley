@@ -22,6 +22,6 @@ It's written in Rust with its own GPU painting code, it's open source under AGPL
 ## Other projects
 
 - **[Job Scanner](https://github.com/CGGrimsley/Job_Scanner)** reads the job postings you browse and gives you an honest score for each one. It also drafts tailored résumés and cover letters using only what your own résumé shows. *Python, Chrome extension, Claude*
-- **[Brushbeater POS](https://github.com/CGGrimsley/POS)** is a Windows counter app for a retail showroom. It keeps shelf stock and the WooCommerce store in step, and saves changes to send later when the internet drops. *Electron, Node.js*
+- **[Brushbeater POS](https://github.com/CGGrimsley/POS)** is a Windows counter app I built for a past job at a retail showroom. It keeps shelf stock and the WooCommerce store in step, and saves changes to send later when the internet drops. *Electron, Node.js*
 - **[Lootbot](https://github.com/CGGrimsley/Lootbot)** is a Discord bot that reads screenshots of loot from the game Rust and keeps a running inventory and leaderboard. *Python, YOLO, PaddleOCR*
 - **[Gold's Beasts Rebalance](https://github.com/CGGrimsley/GBR_DEV)** is a Hytale mod with tougher creatures, and elite variants that appear the more you hunt. *Java*
