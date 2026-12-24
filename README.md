@@ -2,7 +2,7 @@
 
 ## Hello there.
 
-I'm Chris Grimsley, a software developer and Air Force veteran in North Carolina. Right now I'm building **[Warpainter](https://github.com/CGGrimsley/Warpainter)**, a 3D painting program for tabletop miniatures.
+I'm Chris Grimsley, a law student, software developer and Air Force veteran in North Carolina. Right now I'm building **[Warpainter](https://github.com/CGGrimsley/Warpainter)**, a 3D painting program for tabletop miniatures.
 
 My background and work history are at **[christopher-grimsley.com](https://christopher-grimsley.com/)**.
 
