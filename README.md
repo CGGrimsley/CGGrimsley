@@ -1,12 +1,14 @@
-<a href="https://github.com/CGGrimsley/Warpainter"><img src="assets/warpainter-banner.jpg" alt="Warpainter: try paint schemes on your miniatures before you paint the real ones" width="100%"></a>
+<img src="assets/warpainter-banner.jpg" alt="Warpainter: try paint schemes on your miniatures before you paint the real ones" width="100%">
 
 ## Hello there.
 
-I'm Chris Grimsley, a law student, software developer and Air Force veteran in North Carolina. Right now I'm building **[Warpainter](https://github.com/CGGrimsley/Warpainter)**, a 3D painting program for tabletop miniatures.
+I'm Chris Grimsley, a law student, software developer and Air Force veteran in North Carolina. Right now I'm building **Warpainter**, a 3D painting program for tabletop miniatures.
 
 My background and work history are at **[christopher-grimsley.com](https://christopher-grimsley.com/)**.
 
 ## Warpainter
+
+**In private development.**
 
 Open the STL, OBJ or 3MF you're about to print, paint it on screen, and find out whether the scheme works before you open a single pot.
 
@@ -17,7 +19,7 @@ Open the STL, OBJ or 3MF you're about to print, paint it on screen, and find out
 - **Take it to the table.** Warpainter writes a painting guide with pictures to follow on the real miniature.
 - **Work with Claude.** Claude can assemble, paint and export in the window you have open, and you can undo what it painted or moved.
 
-It's written in Rust with its own GPU painting code, it's open source under AGPL-3.0, and it's an early version. **[See the code and how to build it](https://github.com/CGGrimsley/Warpainter)**.
+It's written in Rust with its own GPU painting code.
 
 ## Other projects
 
